@@ -1,6 +1,6 @@
 # KARSA Digital Studio
 
-> KARSA Digital Studio adalah studio jasa pembuatan website untuk UMKM yang berbasis di Surabaya, Jawa Timur, Indonesia. Layanan utama: pembuatan website katalog dengan tombol WhatsApp, landing page, optimasi profil Google Maps (Google Business Profile), dan artikel SEO lokal. Melayani klien di seluruh Indonesia secara online.
+> KARSA Digital Studio adalah studio jasa pembuatan website untuk UMKM di Indonesia. Layanan utama: pembuatan website katalog dengan tombol WhatsApp, landing page, optimasi profil Google Maps (Google Business Profile), dan artikel SEO lokal. Melayani klien di seluruh Indonesia secara online.
 
 ## Layanan dan harga (sekali bayar, dalam Rupiah)
 - Landing Page: Rp299.000. Satu halaman promosi berisi profil usaha, layanan unggulan, galeri foto, tombol WhatsApp.
