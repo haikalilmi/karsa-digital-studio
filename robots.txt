@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karsadigitalstudio.my.id/sitemap.xml

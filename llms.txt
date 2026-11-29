@@ -1,0 +1,23 @@
+# KARSA Digital Studio
+
+> KARSA Digital Studio adalah studio jasa pembuatan website untuk UMKM yang berbasis di Sidoarjo, Jawa Timur, Indonesia. Layanan utama: pembuatan website katalog dengan tombol WhatsApp, landing page, optimasi profil Google Maps (Google Business Profile), dan artikel SEO lokal. Melayani klien di seluruh Indonesia secara online.
+
+## Layanan dan harga (sekali bayar, dalam Rupiah)
+- Landing Page: Rp299.000. Satu halaman promosi berisi profil usaha, layanan unggulan, galeri foto, tombol WhatsApp.
+- Website + Google Maps: Rp499.000. Website katalog sampai 5 halaman, profil Google Maps dirapikan, 1 artikel SEO lokal.
+- Website Kustom: mulai Rp999.000. Harga final tertulis sebelum pengerjaan.
+- Perawatan opsional: Rp99.000 per bulan (update konten, post Google, artikel SEO).
+
+## Fakta pengerjaan
+- Waktu pengerjaan 3 sampai 5 hari kerja setelah materi klien lengkap.
+- Hosting di Netlify (gratis), tanpa biaya bulanan dari KARSA.
+- DP 50 persen, pelunasan setelah website tayang dan diperiksa klien.
+- KARSA tidak menjanjikan peringkat 1 Google; yang dikerjakan adalah struktur SEO lokal yang benar dan konten yang relevan.
+
+## Portofolio
+- Catering Barokah Krian (usaha katering di Krian, Sidoarjo): website katalog menu, optimasi Google Maps, 4 artikel SEO lokal. https://catering-barokah.netlify.app/
+
+## Kontak
+- WhatsApp: +62 823-3886-2528 (https://wa.me/6282338862528)
+- Website: https://karsadigitalstudio.my.id/
+- Profil dan produk digital: https://lynk.id/hiar1108
