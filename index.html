@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KARSA Digital Studio, Jasa Pembuatan Website untuk UMKM</title>
+<meta name="description" content="KARSA Digital Studio membuat website untuk UMKM: katalog dengan tombol WhatsApp, terhubung Google Maps, harga tertulis di depan, selesai 3 sampai 5 hari kerja. Contoh kerja nyata: Catering Barokah Krian.">
+<style>
+:root{--ink:#1F2321;--cream:#F5EFE4;--gold:#8A6D2F;--muted:#5C5546;--line:#D9D0BA}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
+h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+a,summary{cursor:pointer}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;padding:16px 0;flex-wrap:wrap}
+.hd img{width:46px;height:46px}
+.hd .brand{font-family:Georgia,serif;font-size:21px;letter-spacing:3px;line-height:1.1}
+.hd .brand small{display:block;font-family:system-ui,sans-serif;font-size:11px;letter-spacing:2.5px;color:var(--muted)}
+header .wrap{padding-left:22px;padding-right:22px}
+.split a{color:var(--gold);font-weight:600}
+nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 2px}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:64px 0 54px}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.16;margin:0 0 18px}
+.hero p{font-size:19px;color:var(--muted);max-width:34em;margin:0 0 28px}
+.km{font-family:Georgia,serif;font-size:clamp(150px,22vw,250px);line-height:.9;color:var(--ink);text-align:center}
+.km span{display:block;font-family:system-ui,sans-serif;font-size:13px;letter-spacing:2px;color:var(--gold);margin-top:14px}
+.btn{display:inline-flex;align-items:center;min-height:52px;background:var(--ink);color:var(--cream);text-decoration:none;padding:13px 26px;border-radius:8px;font-weight:700;font-size:16px;transition:background .15s ease}
+.btn:hover{background:#343935}
+.btn.gold{background:var(--gold);color:#fff}
+.btn.gold:hover{background:#75591F}
+.link{color:var(--gold);font-weight:700;margin-left:20px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+.kicker{font-family:Georgia,serif;font-style:italic;color:var(--gold);font-size:17px;margin:0 0 6px}
+h2{font-size:clamp(25px,3.4vw,34px);margin:0 0 16px;line-height:1.25}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.split p{color:var(--muted);margin:0 0 14px}
+.facts{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.facts li{display:flex;justify-content:space-between;gap:18px;padding:12px 2px;border-bottom:1px solid var(--line);font-size:16px}
+.facts b{text-align:right}
+.paket-row{display:grid;grid-template-columns:1fr auto;gap:8px 30px;padding:26px 0;border-bottom:1px solid var(--line)}
+.paket-row:first-of-type{border-top:2px solid var(--ink)}
+.paket-row h3{font-family:Georgia,serif;font-size:23px;margin:0}
+.paket-row .harga{font-family:Georgia,serif;font-size:29px;color:var(--gold);white-space:nowrap}
+.paket-row p{grid-column:1/-1;color:var(--muted);margin:0;max-width:46em}
+.note{color:var(--muted);font-size:15.5px;margin-top:20px;max-width:48em}
+.proses{display:grid;grid-template-columns:1fr 1fr;gap:6px 44px}
+.proses div{padding:16px 0;border-bottom:1px solid var(--line)}
+.proses .no{font-family:Georgia,serif;font-style:italic;color:var(--gold);font-size:15px}
+.proses h3{margin:2px 0 4px;font-size:18px}
+.proses p{margin:0;color:var(--muted);font-size:16px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{font-weight:700;font-size:17.5px;min-height:28px}
+details p{color:var(--muted);margin:8px 0 2px;max-width:46em}
+.band{background:var(--ink);color:var(--cream);border-top:none}
+.band h2{color:var(--cream)}
+.band p{color:#D9D0BA;max-width:38em}
+footer{padding:30px 0 110px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);padding:10px 14px;display:none}
+.wa-bar a{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--gold);color:#fff;text-decoration:none;font-weight:700;border-radius:8px}
+@media (max-width:760px){
+ .hero{grid-template-columns:1fr;padding:42px 0 36px}
+ .km{display:none}
+ .split,.proses{grid-template-columns:1fr}
+ .paket-row{grid-template-columns:1fr}
+ .paket-row .harga{font-size:26px}
+ .wa-bar{display:block}
+ .link{margin:14px 0 0;display:inline-block}
+ nav{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <img src="logo.png" alt="Logo KARSA Digital Studio" width="46" height="46">
+  <div class="brand">KARSA<small>DIGITAL STUDIO</small></div>
+  <nav aria-label="Navigasi utama">
+   <a href="#kerja">Contoh kerja</a>
+   <a href="#paket">Paket &amp; harga</a>
+   <a href="#proses">Cara kerja</a>
+   <a href="#faq">Tanya jawab</a>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <div class="hero">
+  <div>
+   <h1>Pelanggan mencari di Google. Website Anda yang mereka temukan.</h1>
+   <p>KARSA membuat website untuk UMKM yang isinya jelas: layanan, harga, foto asli, dan satu tombol WhatsApp besar. Terhubung ke Google Maps, siap dibagikan, harga tertulis di halaman ini.</p>
+   <a class="btn" href="https://wa.me/6282338862528?text=Halo%20KARSA%2C%20saya%20mau%20konsultasi%20pembuatan%20website">Konsultasi lewat WhatsApp</a>
+   <a class="link" href="#paket">Lihat paket dan harga</a>
+  </div>
+  <div class="km" aria-hidden="true">K<span>WEBSITE · GOOGLE MAPS · PRODUK DIGITAL</span></div>
+ </div>
+
+ <section id="kerja">
+  <p class="kicker">Contoh kerja</p>
+  <h2>Satu usaha katering di Krian, dikerjakan sampai tayang</h2>
+  <div class="split">
+   <div>
+    <p>Catering Barokah adalah usaha katering rumahan di Tropodo, Krian, Sidoarjo. Sebelumnya pelanggan hanya bisa menghubunginya dari mulut ke mulut. Sekarang menunya bisa dibuka dari Google Maps dan dibagikan lewat WhatsApp.</p>
+    <p>Silakan periksa sendiri hasilnya, bukan klaim kami: <a href="https://catering-barokah.netlify.app/">catering-barokah.netlify.app</a></p>
+   </div>
+   <ul class="facts">
+    <li><span>Website katalog menu</span><b>Tayang</b></li>
+    <li><span>Profil Google Maps</span><b>Dirapikan</b></li>
+    <li><span>Artikel SEO lokal</span><b>4 terbit</b></li>
+    <li><span>Tombol pesan</span><b>WhatsApp langsung</b></li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="paket">
+  <p class="kicker">Paket dan harga</p>
+  <h2>Pilih sesuai kebutuhan usaha Anda</h2>
+  <div class="paket-row">
+   <h3>Landing Page</h3><div class="harga">Rp299.000</div>
+   <p>Satu halaman promosi: profil usaha, layanan unggulan, galeri foto, tombol WhatsApp. Cocok untuk link bio media sosial dan bahan iklan.</p>
+  </div>
+  <div class="paket-row">
+   <h3>Website + Google Maps</h3><div class="harga">Rp499.000</div>
+   <p>Website katalog sampai 5 halaman, profil Google Maps dirapikan (kategori, daftar layanan, foto, post pertama), dan 1 artikel SEO lokal. Paket ini yang dipakai Catering Barokah.</p>
+  </div>
+  <div class="paket-row">
+   <h3>Website Kustom</h3><div class="harga">Mulai Rp999.000</div>
+   <p>Untuk kebutuhan di luar katalog, misalnya formulir pemesanan atau halaman layanan yang banyak. Harga final selalu tertulis sebelum pekerjaan dimulai.</p>
+  </div>
+  <p class="note">Semua paket sekali bayar. Hosting di Netlify gratis, tidak ada biaya bulanan dari kami. Pengerjaan 3 sampai 5 hari kerja setelah materi Anda lengkap. DP 50 persen, pelunasan setelah website tayang dan Anda periksa. Domain dengan nama usaha sendiri (misalnya .com atau .my.id) bisa kami bantu pasang, biaya domainnya ditanggung pemilik. Perawatan setelah tayang tersedia Rp99.000 per bulan: update konten, post Google, artikel SEO.</p>
+ </section>
+
+ <section id="proses">
+  <p class="kicker">Cara kerja</p>
+  <h2>Empat langkah, tanpa rapat, tanpa istilah teknis</h2>
+  <div class="proses">
+   <div><span class="no">Langkah 1</span><h3>Ngobrol di WhatsApp</h3><p>Ceritakan usaha dan tujuan websitenya. Konsultasi ini gratis dan belum ada kewajiban apa pun.</p></div>
+   <div><span class="no">Langkah 2</span><h3>Anda kirim materi</h3><p>Foto asli usaha, daftar layanan atau menu beserta harganya, dan nomor WhatsApp tujuan. Harga di website selalu dari Anda, tidak kami karang.</p></div>
+   <div><span class="no">Langkah 3</span><h3>Kami kerjakan, Anda periksa</h3><p>Anda menerima link pratinjau dan memeriksanya dari HP. Revisi minor kami kerjakan sebelum tayang.</p></div>
+   <div><span class="no">Langkah 4</span><h3>Tayang dan ditempel</h3><p>Website live, lalu linknya kami tempel ke profil Google Maps dan bio media sosial usaha Anda.</p></div>
+  </div>
+ </section>
+
+ <section id="faq">
+  <p class="kicker">Tanya jawab</p>
+  <h2>Yang biasanya ditanyakan pemilik usaha</h2>
+  <details>
+   <summary>Saya tidak bisa komputer, bagaimana?</summary>
+   <p>Anda menerima website yang sudah jadi, plus panduan singkat cara meminta perubahan harga atau menu. Urusan teknisnya bagian kami.</p>
+  </details>
+  <details>
+   <summary>Apakah website saya dijamin peringkat 1 di Google?</summary>
+   <p>Tidak, dan tidak ada yang bisa menjamin itu. Yang kami kerjakan adalah bagian yang memang berpengaruh: struktur halaman yang benar untuk pencarian lokal, profil Maps yang lengkap, dan artikel yang menjawab pencarian pelanggan di kota Anda.</p>
+  </details>
+  <details>
+   <summary>Berapa biaya bulanannya?</summary>
+   <p>Nol dari kami. Hosting Netlify gratis dan domain nama sendiri biayanya tahunan langsung ke penyedia domain (contoh .my.id sekitar Rp22.000 per tahun). Paket rawat Rp99.000 per bulan sifatnya pilihan, bukan kewajiban.</p>
+  </details>
+  <details>
+   <summary>Kalau saya sudah punya Instagram dan WhatsApp, untuk apa website?</summary>
+   <p>Instagram untuk yang sudah tahu nama usaha Anda. Website dan Google Maps untuk yang belum tahu: orang yang mengetik jenis layanan dan nama kota di Google. Keduanya mengarah ke tombol WhatsApp yang sama.</p>
+  </details>
+ </section>
+</main>
+<section class="band">
+ <div class="wrap">
+  <h2>Ceritakan usaha Anda, kami tunjukkan contoh jadinya</h2>
+  <p>Konsultasi lewat WhatsApp tidak dipungut biaya. Anda akan menerima contoh tampilan dan rincian harga tertulis sebelum memutuskan.</p>
+  <a class="btn gold" href="https://wa.me/6282338862528?text=Halo%20KARSA%2C%20saya%20mau%20konsultasi%20pembuatan%20website">Konsultasi lewat WhatsApp</a>
+ </div>
+</section>
+<footer>
+ <div class="wrap">
+  <span>KARSA Digital Studio, Sidoarjo, Jawa Timur</span>
+  <span>Website · Google Maps · Produk digital</span>
+ </div>
+</footer>
+<div class="wa-bar"><a href="https://wa.me/6282338862528?text=Halo%20KARSA%2C%20saya%20mau%20konsultasi%20pembuatan%20website">Konsultasi lewat WhatsApp</a></div>
+</body>
+</html>
